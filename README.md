@@ -1,9 +1,13 @@
+
 # Ratio-Analysis---Steel-Authority-of-India
 ---
 
 # Financial Analysis & Key Findings
 
 The ratio analysis dashboard evaluates the company's financial performance across four financial years (FY23–FY26) by examining profitability, capital efficiency, leverage, operating efficiency, and growth. Rather than presenting standalone financial ratios, the dashboard interprets how these metrics collectively reflect the company's operational performance and financial health.
+<img width="773" height="878" alt="WhatsApp Image 2026-07-21 at 2 02 45 PM" src="https://github.com/user-attachments/assets/8174c934-d983-44c9-8994-5141dbba5863" />
+<img width="756" height="775" alt="WhatsApp Image 2026-07-21 at 2 03 22 PM" src="https://github.com/user-attachments/assets/5763dc62-da33-4844-b66c-f43e7a7f1317" />
+
 
 ## Profitability Analysis
 
